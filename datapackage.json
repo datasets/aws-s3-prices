@@ -120,6 +120,10 @@
             }
           },
           {
+            "calculate": "datum.storage_class === 'Glacier Flexible Retrieval (formerly Glacier)' ? 'Glacier Flexible Retrieval' : datum.storage_class",
+            "as": "cls"
+          },
+          {
             "calculate": "toNumber(datum.price_usd_per_gb_month) * 100",
             "as": "cents"
           },
@@ -148,14 +152,14 @@
             "title": "US cents per GB per month"
           },
           "color": {
-            "field": "storage_class",
+            "field": "cls",
             "type": "nominal",
             "title": null,
             "sort": [
               "Standard",
               "Standard-Infrequent Access",
               "One Zone-Infrequent Access",
-              "Glacier Flexible Retrieval (formerly Glacier)"
+              "Glacier Flexible Retrieval"
             ],
             "scale": {
               "range": [
@@ -168,7 +172,7 @@
           },
           "tooltip": [
             {
-              "field": "storage_class",
+              "field": "cls",
               "title": "Class"
             },
             {
