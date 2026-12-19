@@ -1,0 +1,188 @@
+{
+  "name": "aws-s3-prices",
+  "title": "Amazon S3 storage prices over time",
+  "description": "What Amazon charges to store a gigabyte for a month in S3, for every storage class except Glacier Deep Archive, in every version of its price list since October 2015 (US East). Standard storage has cost $0.023 per GB-month since December 2016.",
+  "keywords": [
+    "aws s3 pricing",
+    "amazon s3 storage price",
+    "cloud storage prices",
+    "price per gb month",
+    "aws price list",
+    "s3 glacier pricing"
+  ],
+  "licenses": [
+    {
+      "name": "AWS price list terms",
+      "title": "Amazon Web Services Price List (public, no key). AWS states: \"This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com.\" Prices are facts, reproduced unchanged.",
+      "path": "https://aws.amazon.com/terms/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AWS Price List Bulk API, Amazon S3 offer: version index and per-region CSVs",
+      "path": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/index.json"
+    },
+    {
+      "title": "Amazon S3 pricing",
+      "path": "https://aws.amazon.com/s3/pricing/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 200,
+    "gate": {
+      "resources": {
+        "prices": {
+          "minRows": 650,
+          "key": [
+            "version",
+            "storage_class"
+          ],
+          "dateField": "effective_date"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/s3-storage-prices.csv",
+      "name": "prices",
+      "title": "Amazon S3 storage price per GB-month by storage class and price-list version, US East (N. Virginia)",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "version",
+          "storage_class"
+        ],
+        "fields": [
+          {
+            "name": "effective_date",
+            "type": "date",
+            "description": "Start of the period AWS says this price-list version covers; for a newly launched class it can be weeks before launch."
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "AWS price-list version id (publication timestamp)."
+          },
+          {
+            "name": "storage_class",
+            "type": "string",
+            "description": "S3 storage class (one name per class across versions)."
+          },
+          {
+            "name": "usage_type",
+            "type": "string",
+            "description": "AWS usage type the price applies to (the USE1- prefix some versions add is dropped)."
+          },
+          {
+            "name": "price_usd_per_gb_month",
+            "type": "number",
+            "description": "On-demand storage price in US dollars per GB-month, first volume tier.",
+            "unit": "USD per GB-month"
+          },
+          {
+            "name": "first_tier_up_to_gb",
+            "type": "integer",
+            "description": "Upper limit of the first volume tier in GB (empty: one price for all volumes); larger volumes cost less per GB."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "standard-flat",
+      "title": "Amazon S3 Standard storage has cost $0.023 per GB-month since December 2016",
+      "description": "On-demand storage price per GB-month, first volume tier, US East (N. Virginia), at each version of AWS's price list since October 2015, for four storage classes.",
+      "resources": [
+        "prices"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": {
+              "field": "storage_class",
+              "oneOf": [
+                "Standard",
+                "Standard-Infrequent Access",
+                "One Zone-Infrequent Access",
+                "Glacier Flexible Retrieval (formerly Glacier)"
+              ]
+            }
+          },
+          {
+            "calculate": "toNumber(datum.price_usd_per_gb_month) * 100",
+            "as": "cents"
+          },
+          {
+            "calculate": "toDate(datum.effective_date)",
+            "as": "d"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "interpolate": "step-after",
+          "strokeWidth": 2
+        },
+        "encoding": {
+          "x": {
+            "field": "d",
+            "type": "temporal",
+            "title": null,
+            "axis": {
+              "format": "%Y"
+            }
+          },
+          "y": {
+            "field": "cents",
+            "type": "quantitative",
+            "title": "US cents per GB per month"
+          },
+          "color": {
+            "field": "storage_class",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "Standard",
+              "Standard-Infrequent Access",
+              "One Zone-Infrequent Access",
+              "Glacier Flexible Retrieval (formerly Glacier)"
+            ],
+            "scale": {
+              "range": [
+                "#111827",
+                "#2563eb",
+                "#7c3aed",
+                "#9ca3af"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "storage_class",
+              "title": "Class"
+            },
+            {
+              "field": "effective_date",
+              "title": "From"
+            },
+            {
+              "field": "cents",
+              "title": "Cents per GB-month",
+              "format": ".3f"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

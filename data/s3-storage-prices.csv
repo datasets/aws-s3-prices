@@ -1,0 +1,698 @@
+effective_date,version,storage_class,usage_type,price_usd_per_gb_month,first_tier_up_to_gb
+2015-10-01,20151209181126,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.007,
+2015-10-01,20151209181126,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2015-10-01,20151209181126,Standard,TimedStorage-ByteHrs,0.03,1024
+2015-10-01,20151209181126,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2016-01-01,20160107021538,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.007,
+2016-01-01,20160107021538,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2016-01-01,20160107021538,Standard,TimedStorage-ByteHrs,0.03,1024
+2016-01-01,20160107021538,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2016-05-01,20160627182528,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.007,
+2016-05-01,20160627182528,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2016-05-01,20160627182528,Standard,TimedStorage-ByteHrs,0.03,1024
+2016-05-01,20160627182528,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2016-09-01,20161015000153,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.007,
+2016-09-01,20161015000153,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2016-09-01,20161015000153,Standard,TimedStorage-ByteHrs,0.03,1024
+2016-09-01,20161015000153,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2016-12-01,20161212202051,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2016-12-01,20161212202051,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2016-12-01,20161212202051,Standard,TimedStorage-ByteHrs,0.023,51200
+2016-12-01,20161212202051,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2017-01-01,20170419201020,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2017-01-01,20170419201020,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2017-01-01,20170419201020,Standard,TimedStorage-ByteHrs,0.023,51200
+2017-01-01,20170419201020,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2017-04-01,20170424230114,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2017-04-01,20170424230114,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2017-04-01,20170424230114,Standard,TimedStorage-ByteHrs,0.023,51200
+2017-04-01,20170424230114,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2017-08-01,20170828195453,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2017-08-01,20170828195453,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2017-08-01,20170828195453,Standard,TimedStorage-ByteHrs,0.023,51200
+2017-08-01,20170828195453,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2017-10-01,20171027223754,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2017-10-01,20171027223754,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2017-10-01,20171027223754,Standard,TimedStorage-ByteHrs,0.023,51200
+2017-10-01,20171027223754,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2017-11-01,20171129202227,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2017-11-01,20171129202227,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2017-11-01,20171129202227,Standard,TimedStorage-ByteHrs,0.023,51200
+2017-11-01,20171129202227,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2017-12-01,20171219021350,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2017-12-01,20171219021350,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2017-12-01,20171219021350,Standard,TimedStorage-ByteHrs,0.023,51200
+2017-12-01,20171219021350,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2018-01-01,20180212210345,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2018-01-01,20180212210345,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2018-01-01,20180212210345,Standard,TimedStorage-ByteHrs,0.023,51200
+2018-01-01,20180212210345,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2018-02-01,20180212223547,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2018-02-01,20180212223547,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2018-02-01,20180212223547,Standard,TimedStorage-ByteHrs,0.023,51200
+2018-02-01,20180212223547,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2018-03-01,20181012175141,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2018-03-01,20181012175141,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2018-03-01,20181012175141,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2018-03-01,20181012175141,Standard,TimedStorage-ByteHrs,0.023,51200
+2018-03-01,20181012175141,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2018-10-01,20181022183338,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2018-10-01,20181022183338,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2018-10-01,20181022183338,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2018-10-01,20181022183338,Standard,TimedStorage-ByteHrs,0.023,51200
+2018-10-01,20181022183338,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2018-11-01,20181214182645,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2018-11-01,20181214182645,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2018-11-01,20181214182645,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2018-11-01,20181214182645,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2018-11-01,20181214182645,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2018-11-01,20181214182645,Standard,TimedStorage-ByteHrs,0.023,51200
+2018-11-01,20181214182645,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2018-12-01,20190312224723,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2018-12-01,20190312224723,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2018-12-01,20190312224723,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2018-12-01,20190312224723,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2018-12-01,20190312224723,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2018-12-01,20190312224723,Standard,TimedStorage-ByteHrs,0.023,51200
+2018-12-01,20190312224723,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2019-03-01,20190329180643,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2019-03-01,20190329180643,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2019-03-01,20190329180643,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2019-03-01,20190329180643,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2019-03-01,20190329180643,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2019-03-01,20190329180643,Standard,TimedStorage-ByteHrs,0.023,51200
+2019-03-01,20190329180643,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2019-04-01,20190424183837,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2019-04-01,20190424183837,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2019-04-01,20190424183837,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2019-04-01,20190424183837,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2019-04-01,20190424183837,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2019-04-01,20190424183837,Standard,TimedStorage-ByteHrs,0.023,51200
+2019-04-01,20190424183837,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2019-05-01,20190514230535,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2019-05-01,20190514230535,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2019-05-01,20190514230535,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2019-05-01,20190514230535,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2019-05-01,20190514230535,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2019-05-01,20190514230535,Standard,TimedStorage-ByteHrs,0.023,51200
+2019-05-01,20190514230535,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2019-07-01,20190730010033,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2019-07-01,20190730010033,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2019-07-01,20190730010033,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2019-07-01,20190730010033,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2019-07-01,20190730010033,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2019-07-01,20190730010033,Standard,TimedStorage-ByteHrs,0.023,51200
+2019-07-01,20190730010033,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2019-11-01,20200228094205,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2019-11-01,20200228094205,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2019-11-01,20200228094205,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2019-11-01,20200228094205,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2019-11-01,20200228094205,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2019-11-01,20200228094205,Standard,TimedStorage-ByteHrs,0.023,51200
+2019-11-01,20200228094205,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2020-04-01,20200427224505,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2020-04-01,20200427224505,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2020-04-01,20200427224505,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2020-04-01,20200427224505,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2020-04-01,20200427224505,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2020-04-01,20200427224505,Standard,TimedStorage-ByteHrs,0.023,51200
+2020-04-01,20200427224505,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2020-10-01,20201028170622,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2020-10-01,20201028170622,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.004,
+2020-10-01,20201028170622,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2020-10-01,20201028170622,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2020-10-01,20201028170622,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2020-10-01,20201028170622,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2020-10-01,20201028170622,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2020-10-01,20201028170622,Standard,TimedStorage-ByteHrs,0.023,51200
+2020-10-01,20201028170622,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2020-11-01,20201118184739,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2020-11-01,20201118184739,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.004,
+2020-11-01,20201118184739,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2020-11-01,20201118184739,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2020-11-01,20201118184739,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2020-11-01,20201118184739,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2020-11-01,20201118184739,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2020-11-01,20201118184739,Standard,TimedStorage-ByteHrs,0.023,51200
+2020-11-01,20201118184739,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2020-12-01,20210304163753,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2020-12-01,20210304163753,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.004,
+2020-12-01,20210304163753,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2020-12-01,20210304163753,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2020-12-01,20210304163753,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2020-12-01,20210304163753,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2020-12-01,20210304163753,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2020-12-01,20210304163753,Standard,TimedStorage-ByteHrs,0.023,51200
+2020-12-01,20210304163753,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2021-03-01,20210318171314,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2021-03-01,20210318171314,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.004,
+2021-03-01,20210318171314,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2021-03-01,20210318171314,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2021-03-01,20210318171314,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2021-03-01,20210318171314,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2021-03-01,20210318171314,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2021-03-01,20210318171314,Standard,TimedStorage-ByteHrs,0.023,51200
+2021-03-01,20210318171314,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2021-04-01,20210430161229,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2021-04-01,20210430161229,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.004,
+2021-04-01,20210430161229,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2021-04-01,20210430161229,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2021-04-01,20210430161229,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2021-04-01,20210430161229,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2021-04-01,20210430161229,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2021-04-01,20210430161229,Standard,TimedStorage-ByteHrs,0.023,51200
+2021-04-01,20210430161229,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2021-06-01,20210708122740,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2021-06-01,20210708122740,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.004,
+2021-06-01,20210708122740,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2021-06-01,20210708122740,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2021-06-01,20210708122740,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2021-06-01,20210708122740,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2021-06-01,20210708122740,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2021-06-01,20210708122740,Standard,TimedStorage-ByteHrs,0.023,51200
+2021-06-01,20210708122740,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2021-11-01,20211130201043,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.004,
+2021-11-01,20211130201043,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2021-11-01,20211130201043,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.004,
+2021-11-01,20211130201043,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2021-11-01,20211130201043,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2021-11-01,20211130201043,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2021-11-01,20211130201043,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2021-11-01,20211130201043,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2021-11-01,20211130201043,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2021-11-01,20211130201043,Standard,TimedStorage-ByteHrs,0.023,51200
+2021-11-01,20211130201043,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2021-12-01,20211213210357,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2021-12-01,20211213210357,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2021-12-01,20211213210357,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2021-12-01,20211213210357,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2021-12-01,20211213210357,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2021-12-01,20211213210357,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2021-12-01,20211213210357,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2021-12-01,20211213210357,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2021-12-01,20211213210357,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2021-12-01,20211213210357,Standard,TimedStorage-ByteHrs,0.023,51200
+2021-12-01,20211213210357,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2022-01-01,20220120161428,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2022-01-01,20220120161428,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2022-01-01,20220120161428,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2022-01-01,20220120161428,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2022-01-01,20220120161428,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2022-01-01,20220120161428,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2022-01-01,20220120161428,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2022-01-01,20220120161428,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2022-01-01,20220120161428,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2022-01-01,20220120161428,Standard,TimedStorage-ByteHrs,0.023,51200
+2022-01-01,20220120161428,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2022-02-01,20220218005934,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2022-02-01,20220218005934,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2022-02-01,20220218005934,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2022-02-01,20220218005934,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2022-02-01,20220218005934,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2022-02-01,20220218005934,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2022-02-01,20220218005934,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2022-02-01,20220218005934,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2022-02-01,20220218005934,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2022-02-01,20220218005934,Standard,TimedStorage-ByteHrs,0.023,51200
+2022-02-01,20220218005934,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2022-03-01,20220308213051,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2022-03-01,20220308213051,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2022-03-01,20220308213051,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2022-03-01,20220308213051,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2022-03-01,20220308213051,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2022-03-01,20220308213051,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2022-03-01,20220308213051,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2022-03-01,20220308213051,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2022-03-01,20220308213051,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2022-03-01,20220308213051,Standard,TimedStorage-ByteHrs,0.023,51200
+2022-03-01,20220308213051,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2022-04-01,20220411235546,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2022-04-01,20220411235546,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2022-04-01,20220411235546,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2022-04-01,20220411235546,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2022-04-01,20220411235546,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2022-04-01,20220411235546,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2022-04-01,20220411235546,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2022-04-01,20220411235546,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2022-04-01,20220411235546,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2022-04-01,20220411235546,Standard,TimedStorage-ByteHrs,0.023,51200
+2022-04-01,20220411235546,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2022-05-01,20220518004158,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2022-05-01,20220518004158,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2022-05-01,20220518004158,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2022-05-01,20220518004158,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2022-05-01,20220518004158,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2022-05-01,20220518004158,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2022-05-01,20220518004158,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2022-05-01,20220518004158,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2022-05-01,20220518004158,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2022-05-01,20220518004158,Standard,TimedStorage-ByteHrs,0.023,51200
+2022-05-01,20220518004158,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2022-08-01,20220830113002,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2022-08-01,20220830113002,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2022-08-01,20220830113002,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2022-08-01,20220830113002,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2022-08-01,20220830113002,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2022-08-01,20220830113002,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2022-08-01,20220830113002,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2022-08-01,20220830113002,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2022-08-01,20220830113002,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2022-08-01,20220830113002,Standard,TimedStorage-ByteHrs,0.023,51200
+2022-08-01,20220830113002,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2022-09-01,20220909173428,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2022-09-01,20220909173428,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2022-09-01,20220909173428,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2022-09-01,20220909173428,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2022-09-01,20220909173428,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2022-09-01,20220909173428,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2022-09-01,20220909173428,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2022-09-01,20220909173428,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2022-09-01,20220909173428,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2022-09-01,20220909173428,Standard,TimedStorage-ByteHrs,0.023,51200
+2022-09-01,20220909173428,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2022-10-01,20221024195844,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2022-10-01,20221024195844,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2022-10-01,20221024195844,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2022-10-01,20221024195844,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2022-10-01,20221024195844,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2022-10-01,20221024195844,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2022-10-01,20221024195844,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2022-10-01,20221024195844,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2022-10-01,20221024195844,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2022-10-01,20221024195844,Standard,TimedStorage-ByteHrs,0.023,51200
+2022-10-01,20221024195844,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2022-11-01,20221121182152,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2022-11-01,20221121182152,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2022-11-01,20221121182152,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2022-11-01,20221121182152,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2022-11-01,20221121182152,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2022-11-01,20221121182152,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2022-11-01,20221121182152,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2022-11-01,20221121182152,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2022-11-01,20221121182152,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2022-11-01,20221121182152,Standard,TimedStorage-ByteHrs,0.023,51200
+2022-11-01,20221121182152,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2022-12-01,20221222191441,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2022-12-01,20221222191441,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2022-12-01,20221222191441,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2022-12-01,20221222191441,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2022-12-01,20221222191441,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2022-12-01,20221222191441,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2022-12-01,20221222191441,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2022-12-01,20221222191441,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2022-12-01,20221222191441,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2022-12-01,20221222191441,Standard,TimedStorage-ByteHrs,0.023,51200
+2022-12-01,20221222191441,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2023-01-01,20230123170643,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2023-01-01,20230123170643,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2023-01-01,20230123170643,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2023-01-01,20230123170643,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2023-01-01,20230123170643,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2023-01-01,20230123170643,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2023-01-01,20230123170643,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2023-01-01,20230123170643,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2023-01-01,20230123170643,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2023-01-01,20230123170643,Standard,TimedStorage-ByteHrs,0.023,51200
+2023-01-01,20230123170643,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2023-06-01,20230613172314,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2023-06-01,20230613172314,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2023-06-01,20230613172314,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2023-06-01,20230613172314,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2023-06-01,20230613172314,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2023-06-01,20230613172314,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2023-06-01,20230613172314,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2023-06-01,20230613172314,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2023-06-01,20230613172314,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2023-06-01,20230613172314,Standard,TimedStorage-ByteHrs,0.023,51200
+2023-06-01,20230613172314,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2023-07-01,20230801012612,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2023-07-01,20230801012612,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2023-07-01,20230801012612,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2023-07-01,20230801012612,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2023-07-01,20230801012612,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2023-07-01,20230801012612,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2023-07-01,20230801012612,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2023-07-01,20230801012612,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2023-07-01,20230801012612,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2023-07-01,20230801012612,Standard,TimedStorage-ByteHrs,0.023,51200
+2023-07-01,20230801012612,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2023-11-01,20231128155133,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2023-11-01,20231128155133,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2023-11-01,20231128155133,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2023-11-01,20231128155133,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2023-11-01,20231128155133,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2023-11-01,20231128155133,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2023-11-01,20231128155133,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2023-11-01,20231128155133,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2023-11-01,20231128155133,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2023-11-01,20231128155133,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2023-11-01,20231128155133,Standard,TimedStorage-ByteHrs,0.023,51200
+2023-11-01,20231128155133,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2023-12-01,20231220014405,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2023-12-01,20231220014405,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2023-12-01,20231220014405,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2023-12-01,20231220014405,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2023-12-01,20231220014405,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2023-12-01,20231220014405,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2023-12-01,20231220014405,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2023-12-01,20231220014405,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2023-12-01,20231220014405,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2023-12-01,20231220014405,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2023-12-01,20231220014405,Standard,TimedStorage-ByteHrs,0.023,51200
+2023-12-01,20231220014405,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2024-01-01,20240104191038,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2024-01-01,20240104191038,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2024-01-01,20240104191038,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2024-01-01,20240104191038,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2024-01-01,20240104191038,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2024-01-01,20240104191038,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2024-01-01,20240104191038,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2024-01-01,20240104191038,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2024-01-01,20240104191038,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2024-01-01,20240104191038,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2024-01-01,20240104191038,Standard,TimedStorage-ByteHrs,0.023,51200
+2024-01-01,20240104191038,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2024-02-01,20240213164049,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2024-02-01,20240213164049,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2024-02-01,20240213164049,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2024-02-01,20240213164049,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2024-02-01,20240213164049,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2024-02-01,20240213164049,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2024-02-01,20240213164049,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2024-02-01,20240213164049,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2024-02-01,20240213164049,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2024-02-01,20240213164049,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2024-02-01,20240213164049,Standard,TimedStorage-ByteHrs,0.023,51200
+2024-02-01,20240213164049,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2024-06-01,20240615001341,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2024-06-01,20240615001341,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2024-06-01,20240615001341,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2024-06-01,20240615001341,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2024-06-01,20240615001341,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2024-06-01,20240615001341,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2024-06-01,20240615001341,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2024-06-01,20240615001341,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2024-06-01,20240615001341,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2024-06-01,20240615001341,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2024-06-01,20240615001341,Standard,TimedStorage-ByteHrs,0.023,51200
+2024-06-01,20240615001341,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2024-07-01,20240711003858,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2024-07-01,20240711003858,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2024-07-01,20240711003858,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2024-07-01,20240711003858,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2024-07-01,20240711003858,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2024-07-01,20240711003858,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2024-07-01,20240711003858,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2024-07-01,20240711003858,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2024-07-01,20240711003858,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2024-07-01,20240711003858,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2024-07-01,20240711003858,Standard,TimedStorage-ByteHrs,0.023,51200
+2024-07-01,20240711003858,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2024-08-01,20240821174741,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2024-08-01,20240821174741,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2024-08-01,20240821174741,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2024-08-01,20240821174741,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2024-08-01,20240821174741,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2024-08-01,20240821174741,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2024-08-01,20240821174741,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2024-08-01,20240821174741,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2024-08-01,20240821174741,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2024-08-01,20240821174741,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2024-08-01,20240821174741,Standard,TimedStorage-ByteHrs,0.023,51200
+2024-08-01,20240821174741,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2024-11-01,20250113172858,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2024-11-01,20250113172858,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2024-11-01,20250113172858,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2024-11-01,20250113172858,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2024-11-01,20250113172858,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2024-11-01,20250113172858,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2024-11-01,20250113172858,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2024-11-01,20250113172858,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2024-11-01,20250113172858,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2024-11-01,20250113172858,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2024-11-01,20250113172858,Standard,TimedStorage-ByteHrs,0.023,51200
+2024-11-01,20250113172858,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2025-01-01,20250117205410,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2025-01-01,20250117205410,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2025-01-01,20250117205410,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2025-01-01,20250117205410,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2025-01-01,20250117205410,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2025-01-01,20250117205410,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2025-01-01,20250117205410,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2025-01-01,20250117205410,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2025-01-01,20250117205410,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2025-01-01,20250117205410,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2025-01-01,20250117205410,Standard,TimedStorage-ByteHrs,0.023,51200
+2025-01-01,20250117205410,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2025-02-01,20250304195059,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2025-02-01,20250304195059,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2025-02-01,20250304195059,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2025-02-01,20250304195059,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2025-02-01,20250304195059,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2025-02-01,20250304195059,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2025-02-01,20250304195059,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2025-02-01,20250304195059,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2025-02-01,20250304195059,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2025-02-01,20250304195059,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2025-02-01,20250304195059,Standard,TimedStorage-ByteHrs,0.023,51200
+2025-02-01,20250304195059,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2025-03-01,20250331190430,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2025-03-01,20250331190430,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2025-03-01,20250331190430,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2025-03-01,20250331190430,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2025-03-01,20250331190430,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2025-03-01,20250331190430,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2025-03-01,20250331190430,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2025-03-01,20250331190430,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2025-03-01,20250331190430,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2025-03-01,20250331190430,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2025-03-01,20250331190430,Standard,TimedStorage-ByteHrs,0.023,51200
+2025-03-01,20250331190430,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2025-04-01,20250408215309,Express One Zone,TimedStorage-XZ-ByteHrs,0.16,
+2025-04-01,20250408215309,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2025-04-01,20250408215309,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2025-04-01,20250408215309,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2025-04-01,20250408215309,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2025-04-01,20250408215309,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2025-04-01,20250408215309,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2025-04-01,20250408215309,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2025-04-01,20250408215309,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2025-04-01,20250408215309,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2025-04-01,20250408215309,Standard,TimedStorage-ByteHrs,0.023,51200
+2025-04-01,20250408215309,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2025-04-10,20250410204625,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2025-04-10,20250410204625,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2025-04-10,20250410204625,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2025-04-10,20250410204625,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2025-04-10,20250410204625,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2025-04-10,20250410204625,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2025-04-10,20250410204625,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2025-04-10,20250410204625,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2025-04-10,20250410204625,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2025-04-10,20250410204625,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2025-04-10,20250410204625,Standard,TimedStorage-ByteHrs,0.023,51200
+2025-04-10,20250410204625,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2025-05-01,20250605175657,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2025-05-01,20250605175657,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2025-05-01,20250605175657,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2025-05-01,20250605175657,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2025-05-01,20250605175657,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2025-05-01,20250605175657,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2025-05-01,20250605175657,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2025-05-01,20250605175657,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2025-05-01,20250605175657,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2025-05-01,20250605175657,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2025-05-01,20250605175657,Standard,TimedStorage-ByteHrs,0.023,51200
+2025-05-01,20250605175657,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2025-06-01,20250626230115,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2025-06-01,20250626230115,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2025-06-01,20250626230115,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2025-06-01,20250626230115,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2025-06-01,20250626230115,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2025-06-01,20250626230115,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2025-06-01,20250626230115,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2025-06-01,20250626230115,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2025-06-01,20250626230115,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2025-06-01,20250626230115,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2025-06-01,20250626230115,Standard,TimedStorage-ByteHrs,0.023,51200
+2025-06-01,20250626230115,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2025-07-01,20250717165314,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2025-07-01,20250717165314,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2025-07-01,20250717165314,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2025-07-01,20250717165314,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2025-07-01,20250717165314,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2025-07-01,20250717165314,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2025-07-01,20250717165314,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2025-07-01,20250717165314,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2025-07-01,20250717165314,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2025-07-01,20250717165314,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2025-07-01,20250717165314,Standard,TimedStorage-ByteHrs,0.023,51200
+2025-07-01,20250717165314,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2025-08-01,20250828194334,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2025-08-01,20250828194334,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2025-08-01,20250828194334,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2025-08-01,20250828194334,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2025-08-01,20250828194334,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2025-08-01,20250828194334,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2025-08-01,20250828194334,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2025-08-01,20250828194334,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2025-08-01,20250828194334,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2025-08-01,20250828194334,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2025-08-01,20250828194334,Standard,TimedStorage-ByteHrs,0.023,51200
+2025-08-01,20250828194334,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2025-10-01,20251022211455,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2025-10-01,20251022211455,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2025-10-01,20251022211455,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2025-10-01,20251022211455,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2025-10-01,20251022211455,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2025-10-01,20251022211455,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2025-10-01,20251022211455,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2025-10-01,20251022211455,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2025-10-01,20251022211455,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2025-10-01,20251022211455,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2025-10-01,20251022211455,Standard,TimedStorage-ByteHrs,0.023,51200
+2025-10-01,20251022211455,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2025-11-01,20251202154420,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2025-11-01,20251202154420,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2025-11-01,20251202154420,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2025-11-01,20251202154420,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2025-11-01,20251202154420,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2025-11-01,20251202154420,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2025-11-01,20251202154420,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2025-11-01,20251202154420,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2025-11-01,20251202154420,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2025-11-01,20251202154420,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2025-11-01,20251202154420,Standard,TimedStorage-ByteHrs,0.023,51200
+2025-11-01,20251202154420,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2026-02-01,20260223232215,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2026-02-01,20260223232215,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2026-02-01,20260223232215,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2026-02-01,20260223232215,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2026-02-01,20260223232215,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2026-02-01,20260223232215,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2026-02-01,20260223232215,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2026-02-01,20260223232215,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2026-02-01,20260223232215,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2026-02-01,20260223232215,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2026-02-01,20260223232215,Standard,TimedStorage-ByteHrs,0.023,51200
+2026-02-01,20260223232215,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2026-03-01,20260407165338,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2026-03-01,20260407165338,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2026-03-01,20260407165338,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2026-03-01,20260407165338,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2026-03-01,20260407165338,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2026-03-01,20260407165338,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2026-03-01,20260407165338,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2026-03-01,20260407165338,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2026-03-01,20260407165338,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2026-03-01,20260407165338,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2026-03-01,20260407165338,Standard,TimedStorage-ByteHrs,0.023,51200
+2026-03-01,20260407165338,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2026-04-01,20260427212459,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2026-04-01,20260427212459,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2026-04-01,20260427212459,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2026-04-01,20260427212459,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2026-04-01,20260427212459,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2026-04-01,20260427212459,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2026-04-01,20260427212459,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2026-04-01,20260427212459,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2026-04-01,20260427212459,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2026-04-01,20260427212459,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2026-04-01,20260427212459,Standard,TimedStorage-ByteHrs,0.023,51200
+2026-04-01,20260427212459,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2026-05-01,20260528222723,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2026-05-01,20260528222723,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2026-05-01,20260528222723,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2026-05-01,20260528222723,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2026-05-01,20260528222723,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2026-05-01,20260528222723,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2026-05-01,20260528222723,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2026-05-01,20260528222723,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2026-05-01,20260528222723,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2026-05-01,20260528222723,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2026-05-01,20260528222723,Standard,TimedStorage-ByteHrs,0.023,51200
+2026-05-01,20260528222723,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2026-06-01,20260618210942,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2026-06-01,20260618210942,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2026-06-01,20260618210942,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2026-06-01,20260618210942,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2026-06-01,20260618210942,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2026-06-01,20260618210942,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2026-06-01,20260618210942,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2026-06-01,20260618210942,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2026-06-01,20260618210942,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2026-06-01,20260618210942,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2026-06-01,20260618210942,Standard,TimedStorage-ByteHrs,0.023,51200
+2026-06-01,20260618210942,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2026-07-01,20260806170011,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2026-07-01,20260806170011,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2026-07-01,20260806170011,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2026-07-01,20260806170011,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2026-07-01,20260806170011,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2026-07-01,20260806170011,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2026-07-01,20260806170011,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2026-07-01,20260806170011,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2026-07-01,20260806170011,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2026-07-01,20260806170011,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2026-07-01,20260806170011,Standard,TimedStorage-ByteHrs,0.023,51200
+2026-07-01,20260806170011,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2026-08-01,20260916132208,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2026-08-01,20260916132208,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2026-08-01,20260916132208,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2026-08-01,20260916132208,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2026-08-01,20260916132208,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2026-08-01,20260916132208,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2026-08-01,20260916132208,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2026-08-01,20260916132208,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2026-08-01,20260916132208,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2026-08-01,20260916132208,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2026-08-01,20260916132208,Standard,TimedStorage-ByteHrs,0.023,51200
+2026-08-01,20260916132208,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2026-09-01,20260928230416,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2026-09-01,20260928230416,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2026-09-01,20260928230416,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2026-09-01,20260928230416,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2026-09-01,20260928230416,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2026-09-01,20260928230416,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2026-09-01,20260928230416,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2026-09-01,20260928230416,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2026-09-01,20260928230416,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2026-09-01,20260928230416,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2026-09-01,20260928230416,Standard,TimedStorage-ByteHrs,0.023,51200
+2026-09-01,20260928230416,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2026-10-01,20261109154310,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2026-10-01,20261109154310,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2026-10-01,20261109154310,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2026-10-01,20261109154310,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2026-10-01,20261109154310,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2026-10-01,20261109154310,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2026-10-01,20261109154310,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2026-10-01,20261109154310,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2026-10-01,20261109154310,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2026-10-01,20261109154310,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2026-10-01,20261109154310,Standard,TimedStorage-ByteHrs,0.023,51200
+2026-10-01,20261109154310,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2026-11-01,20261129213300,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2026-11-01,20261129213300,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2026-11-01,20261129213300,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2026-11-01,20261129213300,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2026-11-01,20261129213300,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2026-11-01,20261129213300,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2026-11-01,20261129213300,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2026-11-01,20261129213300,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2026-11-01,20261129213300,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2026-11-01,20261129213300,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2026-11-01,20261129213300,Standard,TimedStorage-ByteHrs,0.023,51200
+2026-11-01,20261129213300,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
+2026-12-01,20261214230727,Express One Zone,TimedStorage-XZ-ByteHrs,0.11,
+2026-12-01,20261214230727,Glacier Flexible Retrieval (formerly Glacier),TimedStorage-GlacierByteHrs,0.0036,
+2026-12-01,20261214230727,Glacier Instant Retrieval,TimedStorage-GIR-ByteHrs,0.004,
+2026-12-01,20261214230727,Intelligent-Tiering Archive Access,TimedStorage-INT-AA-ByteHrs,0.0036,
+2026-12-01,20261214230727,Intelligent-Tiering Archive Instant Access,TimedStorage-INT-AIA-ByteHrs,0.004,
+2026-12-01,20261214230727,Intelligent-Tiering Deep Archive Access,TimedStorage-INT-DAA-ByteHrs,0.00099,
+2026-12-01,20261214230727,Intelligent-Tiering Frequent Access,TimedStorage-INT-FA-ByteHrs,0.023,51200
+2026-12-01,20261214230727,Intelligent-Tiering Infrequent Access,TimedStorage-INT-IA-ByteHrs,0.0125,
+2026-12-01,20261214230727,One Zone-Infrequent Access,TimedStorage-ZIA-ByteHrs,0.01,
+2026-12-01,20261214230727,Reduced Redundancy,TimedStorage-RRS-ByteHrs,0.024,1024
+2026-12-01,20261214230727,Standard,TimedStorage-ByteHrs,0.023,51200
+2026-12-01,20261214230727,Standard-Infrequent Access,TimedStorage-SIA-ByteHrs,0.0125,
