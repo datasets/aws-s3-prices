@@ -24,7 +24,7 @@ One row per price-list version and storage class (697 rows, 74 versions from Oct
 
 Source: AWS Price List Bulk API, Amazon S3 offer (https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/index.json), every version's US East CSV, downloaded 19 December 2026.
 
-Licence: the price list is public and needs no key. AWS states: "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com." Prices are facts and are reproduced unchanged. Please credit Amazon Web Services.
+Licence: public domain. Published prices are facts and not subject to copyright; the price list is public and needs no key. AWS states: "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com." Please credit Amazon Web Services.
 
 ## Upkeep
 

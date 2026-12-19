@@ -12,9 +12,9 @@
   ],
   "licenses": [
     {
-      "name": "AWS price list terms",
-      "title": "Amazon Web Services Price List (public, no key). AWS states: \"This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com.\" Prices are facts, reproduced unchanged.",
-      "path": "https://aws.amazon.com/terms/"
+      "name": "other-pd",
+      "title": "Public domain (facts): published prices are facts and not subject to copyright. AWS states: \"This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com.\"",
+      "path": "https://aws.amazon.com/s3/pricing/"
     }
   ],
   "sources": [
