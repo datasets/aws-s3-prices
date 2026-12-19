@@ -1,4 +1,4 @@
-What Amazon charges to store a gigabyte for a month in S3, for every storage class except Glacier Deep Archive, in every version of its price list since October 2015 (US East). Standard storage has cost $0.023 per GB-month since December 2016. From the AWS Price List, updated monthly.
+Amazon S3 Standard storage has cost $0.023 per gigabyte-month since December 2016. What Amazon charges to store a gigabyte for a month in S3, for every storage class except Glacier Deep Archive, in every version of its price list since October 2015 (US East). From the AWS Price List, updated monthly.
 
 ## What stands out
 
